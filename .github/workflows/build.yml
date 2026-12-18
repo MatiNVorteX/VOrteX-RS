@@ -1,0 +1,21 @@
+name: Build EXE
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: rust-project
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo build --release --bin vortex-rs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vortex-rs-exe
+          path: rust-project/target/release/vortex-rs.exe

@@ -1,0 +1,6 @@
+{
+  "name": "WireSock-RS",
+  "description": "Lightweight Rust-based Windows WireSock client with Split Tunneling, Exit Node Chaining, and built-in Clean IP / SNI / Endpoint Scanner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

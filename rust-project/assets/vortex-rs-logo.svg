@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256">
+  <defs>
+    <linearGradient id="vortex-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111C2D"/>
+      <stop offset="100%" stop-color="#090F1A"/>
+    </linearGradient>
+    <linearGradient id="vortex-blade-a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="vortex-blade-b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#vortex-bg)" stroke="#1E344F" stroke-width="2"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#1E3A54" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <path d="M 14 19 C 22 14, 34 14, 41 21 C 46 26, 46 35, 39 40 C 35 43, 30 43, 27 40"
+        fill="none" stroke="url(#vortex-blade-a)" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M 50 45 C 42 50, 30 50, 23 43 C 18 38, 18 29, 25 24 C 29 21, 34 21, 37 24"
+        fill="none" stroke="url(#vortex-blade-b)" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M 24.5 26 L 32 41.5 L 39.5 26"
+        fill="none" stroke="#F0FDF4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="31.5" r="2.6" fill="#2DD4BF"/>
+</svg>

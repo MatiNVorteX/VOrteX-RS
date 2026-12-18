@@ -1,0 +1,15 @@
+# Vortex-RS Portable Static Build Configuration
+# Links the Windows C Runtime (vcruntime140 / msvcp140) statically inside vortex-rs.exe
+# so the binary runs standalone on ANY clean Windows 10/11 PC with zero VC++ Redistributable.
+
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.i686-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.aarch64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-C", "link-arg=-static"]
